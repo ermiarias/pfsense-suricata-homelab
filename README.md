@@ -17,12 +17,12 @@ This project demonstrates the design, deployment, and validation of an isolated 
 ### 1. Firewall Deployment & System Configuration
 Configured pfSense as the primary security gateway with custom DNS resolvers (`1.1.1.1`, `8.8.8.8`), NTP synchronization, and secure HTTPS web administration accessible exclusively from the internal LAN.
 
-![pfSense System Information](pf1.png)
+![pfSense System Information](pf1.jpg)
 
 ### 2. Network Interface Segmentation & Routing
 Verified active full-duplex links across both `WAN` and `LAN` interfaces, ensuring all traffic from the internal Kali Linux client routes through the firewall.
 
-![pfSense Network Interfaces](pf2.png)
+![pfSense Network Interfaces](pf2.jpg)
 
 ### 3. Intrusion Detection System (Suricata IDS) & Attack Simulation
 - Installed **Suricata** on pfSense and enabled the **ETOpen Emerging Threats** ruleset.
@@ -34,7 +34,7 @@ Verified active full-duplex links across both `WAN` and `LAN` interfaces, ensuri
 - **Result:** Suricata successfully inspected the TCP/HTTP payloads and triggered Priority 1 alerts (`ET SCAN Possible Nmap User-Agent Observed`, SID `1:2024364`).
 
 ![Suricata IDS Alerts](pf3.png)
-
+![Suricata Alert Details](pf4.png)
 ## 🎯 Key Skills Demonstrated
 - Virtualized Network Architecture & Segmentation (Hyper-V, Private vSwitch)
 - Next-Generation Firewall Administration (pfSense, DHCP, DNS, NAT)
